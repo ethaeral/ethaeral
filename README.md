@@ -1,10 +1,7 @@
 <h1  style="color:#3E8E7E;">Hey, I’m <strong>Richany</strong></h1>
 
 ### <span style="color:#3E8E7E;">💡 About Me</span>
-
-- 💼 Software Consultant
-- 🌿 Focused on real world application of data analytics findings
-- ⚡ Math > Economics major (public policy + community development minor) exploring policy-driven insights
+Software Consultant; Focused on real world application of data analytics findings; Math $\to$ Economics major (public policy + community development minor) exploring policy-driven insights
 
 ### <span style="color:#3E8E7E;">🚀 Currently Building</span>
 
@@ -25,7 +22,8 @@ I like graph databases, ArcGIS data, clustering algorithms, and route optimizati
 - Non traditional economic indicators
 - Systems and design, post greenfield optimization strategies
 - Accessibility and inclusivity
-- Foraging, funguys, etymology, history, tea, beat production, languages, FOOD  
+- Math visualizations
+- Foraging, biomimicry, funguys, etymology, history, tea, beat production, languages, and food  
 
 ### <span style="color:#3E8E7E;">🍄 Ask me about my work</span>
 
